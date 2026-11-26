@@ -1,4 +1,4 @@
-<h1 align="center">Portfolio Elite 🚀</h1>
+<h1 align="center">Portfolio</h1>
 
 <p align="center">
   Bem-vindo ao repositório oficial do meu portfólio pessoal. Um espaço projetado para exibir projetos de alto impacto em <strong>Desenvolvimento Python, IA Aplicada</strong> e <strong>Segurança de Dados</strong>.
